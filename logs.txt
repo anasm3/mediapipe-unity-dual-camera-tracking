@@ -1,0 +1,113 @@
+The referenced script (Unknown) on this Behaviour is missing!
+
+The referenced script (Unknown) on this Behaviour is missing!
+
+The referenced script (Unknown) on this Behaviour is missing!
+
+[DualCameraProvider] Initializing dual-camera setup...
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Initialize () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:127)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Start () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:106)
+
+[DualCameraProvider] Found 2 camera(s):
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider:ListAvailableCameras () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:148)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Initialize () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:130)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Start () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:106)
+
+  [0] DroidCam Video
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider:ListAvailableCameras () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:152)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Initialize () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:130)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Start () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:106)
+
+  [1] HP HD Camera
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider:ListAvailableCameras () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:152)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Initialize () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:130)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Start () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:106)
+
+[DualCameraProvider] Camera 1 (Hands): DroidCam Video
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider:InitializeCameras () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:171)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Initialize () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:133)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Start () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:106)
+
+[DualCameraProvider] Camera 2 (Face+Hands): HP HD Camera
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider:InitializeCameras () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:184)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Initialize () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:133)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Start () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:106)
+
+[DualCameraProvider] Camera 1 ready: 1920x1080
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeAfterCamerasReady>d__51:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:218)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+[DualCameraProvider] Camera 2 ready: 640x480
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeAfterCamerasReady>d__51:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:232)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+[DualCameraProvider] Checking model files...
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeMediaPipeTasks>d__52:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:258)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeAfterCamerasReady>d__51:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:245)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+  Hand model: D:/mediapipe_openCV/mediapipe_openCV/Assets/StreamingAssets\hand_landmarker.task
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeMediaPipeTasks>d__52:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:259)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeAfterCamerasReady>d__51:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:245)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+  Face model: D:/mediapipe_openCV/mediapipe_openCV/Assets/StreamingAssets\face_landmarker.task
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeMediaPipeTasks>d__52:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:260)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeAfterCamerasReady>d__51:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:245)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+  Hand model exists: True
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeMediaPipeTasks>d__52:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:265)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeAfterCamerasReady>d__51:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:245)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+  Face model exists: True
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeMediaPipeTasks>d__52:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:266)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeAfterCamerasReady>d__51:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:245)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+[DualCameraProvider] Camera 1 hand landmarker initialized
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeMediaPipeTasks>d__52:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:304)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeAfterCamerasReady>d__51:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:245)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+[DualCameraProvider] Camera 2 face landmarker initialized
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeMediaPipeTasks>d__52:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:338)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+[DualCameraProvider] Initialization complete!
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider/<InitializeMediaPipeTasks>d__52:MoveNext () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:347)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+[DualCameraProvider] Shutdown complete
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Shutdown () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:642)
+MediaPipeIntegration.DualCameraMediaPipeProvider:OnApplicationQuit () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:646)
+
+[DualCameraProvider] Shutdown complete
+UnityEngine.Debug:Log (object)
+MediaPipeIntegration.DualCameraMediaPipeProvider:Shutdown () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:642)
+MediaPipeIntegration.DualCameraMediaPipeProvider:OnDestroy () (at Assets/Scripts/MediaPipeIntegration/DualCameraMediaPipeProvider.cs:645)
+
